@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+body {
+    background-color: #191919;
+}
+
 /* Header section Start*/
 
 header {
@@ -120,6 +124,7 @@ p {
     justify-content: center;
     align-items: center;
     border: none;
+    margin-top: 98px;
 
 }
 
@@ -161,4 +166,117 @@ p {
     cursor: pointer;
     transition: 0.4s;
     border-color: rgb(100, 96, 96);
+}
+
+.main-section {
+    border: none;
+     width: 98vw;
+    height: 15vh;
+    line-height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#head3 {
+    text-align: center;
+    color: white;
+    font-size: 70px;
+}
+
+#para {
+    text-align: center;
+    color: white;
+    font-size: 20px;
+}
+
+.main-container {
+    border: none;
+    width: 98vw;
+    height: 80vh;
+     display: flex; 
+     /* justify-content: space-between; */
+    gap: 50px;
+}
+
+#card1 {
+    border: none;
+    
+    width: 30vw;
+    height: 70vh;
+
+}
+
+#card1 img{
+     border-radius: 20px;
+    object-fit: cover;
+    width: 100%;
+    height: 420px;
+}
+
+#max{
+    color: yellow;
+    margin-top: 20px;
+    font-size: 20px;
+    margin-left: 80px;
+}
+
+#card2{
+     border: none; 
+    width: 30vw;
+    height: 70vh;
+}
+
+#card2 img{
+    border-radius: 20px;
+    object-fit: cover;
+    width: 100%;
+    height: 420px;
+}
+#campfit{
+    color: yellow;
+    margin-top: 20px;
+    font-size: 20px;
+    margin-left: 80px;
+}
+
+#card3{
+      border: none; 
+    width: 30vw;
+    height: 70vh;
+}
+
+#card3 img{
+    border-radius: 20px;
+     object-fit: cover;
+    width: 100%;
+    height: 420px;
+}
+
+#powerfit{
+     color: yellow;
+    margin-top: 20px;
+    font-size: 20px;
+    margin-left: 80px;
+}
+
+#card4{
+      border: none; 
+    width: 30vw;
+    height: 70vh;
+}
+
+#card4 img{
+    border-radius: 20px;
+     object-fit: cover;
+    width: 100%;
+    height: 420px;
+}
+
+#spinfit{
+     color: yellow;
+    margin-top: 20px;
+    font-size: 20px;
+    margin-left: 80px;
 }
