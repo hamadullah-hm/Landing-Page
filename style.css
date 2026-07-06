@@ -280,3 +280,66 @@ p {
     font-size: 20px;
     margin-left: 80px;
 }
+
+#personal-trainer{
+      display: flex;
+      justify-content: space-between;
+      margin-top: 100px;
+}
+
+#train1{
+    
+    border: none;
+    width: 40vw;
+    height: 95vh;
+
+}
+
+#train1 img{
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+    border-radius: 20px;
+    width: 40vw;
+    height: 94vh;
+}
+#train2{
+    border: none;
+     width: 60vw;
+    height: 95vh;
+}
+
+
+#train-head1{
+    text-align: center;
+    color: white;
+    font-size: 80px;
+}
+
+#train-para1{
+    color: white;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+#train-para2{
+    margin-left: 40px;
+    margin-top: 60px;
+    color:#63615f;
+     font-size: 25px;
+
+}
+
+#train-btn{
+    font-weight: 900;
+    margin-top: 80px;
+    margin-left: 60px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#train-btn:hover{
+    background-color: yellow;
+    cursor: pointer;
+    transition: 0.4s;
+}
