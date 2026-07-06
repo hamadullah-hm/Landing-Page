@@ -14,6 +14,7 @@ header {
     background-color: #191919;
     justify-content: space-between;
     align-items: center;
+    position: fixed;
     border: none;
     width: 98vw;
     display: flex;
@@ -26,6 +27,7 @@ a {
     list-style: none;
     padding: 20px;
 }
+
 
 ul {
     display: flex;
@@ -170,7 +172,7 @@ p {
 
 .main-section {
     border: none;
-     width: 98vw;
+    width: 98vw;
     height: 15vh;
     line-height: 50px;
     display: flex;
@@ -195,107 +197,108 @@ p {
     border: none;
     width: 98vw;
     height: 80vh;
-     display: flex; 
-     /* justify-content: space-between; */
+    display: flex;
+    /* justify-content: space-between; */
     gap: 50px;
 }
 
 #card1 {
     border: none;
-    
+
     width: 30vw;
     height: 70vh;
 
 }
 
-#card1 img{
-     border-radius: 20px;
+#card1 img {
+    border-radius: 20px;
     object-fit: cover;
     width: 100%;
     height: 420px;
 }
 
-#max{
+#max {
     color: yellow;
     margin-top: 20px;
     font-size: 20px;
     margin-left: 80px;
 }
 
-#card2{
-     border: none; 
+#card2 {
+    border: none;
     width: 30vw;
     height: 70vh;
 }
 
-#card2 img{
+#card2 img {
     border-radius: 20px;
     object-fit: cover;
     width: 100%;
     height: 420px;
 }
-#campfit{
+
+#campfit {
     color: yellow;
     margin-top: 20px;
     font-size: 20px;
     margin-left: 80px;
 }
 
-#card3{
-      border: none; 
+#card3 {
+    border: none;
     width: 30vw;
     height: 70vh;
 }
 
-#card3 img{
+#card3 img {
     border-radius: 20px;
-     object-fit: cover;
+    object-fit: cover;
     width: 100%;
     height: 420px;
 }
 
-#powerfit{
-     color: yellow;
+#powerfit {
+    color: yellow;
     margin-top: 20px;
     font-size: 20px;
     margin-left: 80px;
 }
 
-#card4{
-      border: none; 
+#card4 {
+    border: none;
     width: 30vw;
     height: 70vh;
 }
 
-#card4 img{
+#card4 img {
     border-radius: 20px;
-     object-fit: cover;
+    object-fit: cover;
     width: 100%;
     height: 420px;
 }
 
-#spinfit{
-     color: yellow;
+#spinfit {
+    color: yellow;
     margin-top: 20px;
     font-size: 20px;
     margin-left: 80px;
 }
 
-#personal-trainer{
-      display: flex;
-      justify-content: space-between;
-      margin-top: 100px;
+#personal-trainer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
 }
 
-#train1{
-    
+#train1 {
+
     border: none;
     width: 40vw;
     height: 95vh;
 
 }
 
-#train1 img{
+#train1 img {
     background-size: cover;
     background-position: center;
     object-fit: cover;
@@ -303,34 +306,35 @@ p {
     width: 40vw;
     height: 94vh;
 }
-#train2{
+
+#train2 {
     border: none;
-     width: 60vw;
+    width: 60vw;
     height: 95vh;
 }
 
 
-#train-head1{
+#train-head1 {
     text-align: center;
     color: white;
     font-size: 80px;
 }
 
-#train-para1{
+#train-para1 {
     color: white;
     font-size: 20px;
     margin-top: 20px;
 }
 
-#train-para2{
+#train-para2 {
     margin-left: 40px;
     margin-top: 60px;
-    color:#63615f;
-     font-size: 25px;
+    color: #63615f;
+    font-size: 25px;
 
 }
 
-#train-btn{
+#train-btn {
     font-weight: 900;
     margin-top: 80px;
     margin-left: 60px;
@@ -338,8 +342,46 @@ p {
     border-radius: 10px;
 }
 
-#train-btn:hover{
+#train-btn:hover {
     background-color: yellow;
     cursor: pointer;
     transition: 0.4s;
+}
+
+/* Footer Section */
+
+#footer-section{
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 199px;
+    align-items: center;
+    flex-direction: row;
+    line-height: 50px;
+    background-color: #383837;
+    margin-top: 80px;
+    width: 99vw;
+    height: 50vh;
+    border: none;
+}
+
+#f-box{
+    position: relative;
+    left: 20px;
+    color: white;
+}
+
+#input-form{
+    padding: 5px;
+    color: #8F8F8F;
+    font-size: 18px;
+    border-color:rgb(61, 60, 60) ;
+    background-color: rgb(39, 38, 38);
+}
+
+#f-btn{
+    padding: 10px;
+    background-color: yellow;
+    color: black;
+    font-weight: 900;
+    cursor: pointer;
 }
